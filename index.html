@@ -12,7 +12,7 @@
 <header class="site-header">
   <div class="container nav">
     <a class="brand" href="#home">
-      <img src="assets\Logo.jpg" alt="Padilla Traveller's Inn Building Photo">
+      <img brand-logo src="assets\Logo.jpg" alt="Padilla Traveller's Inn Building Photo">
       <h2>Padilla Traveller’s Inn</h2>
     </a>
 
@@ -35,10 +35,10 @@
   <img src="assets\CoverPage.jpg" alt="Padilla Traveller's Inn Building.">
   <div class="container hero-content">
     <div class="hero-panel">
-      <div class="badges">
-        <span class="badge">4 cozy rooms</span>
-        <span class="badge">Free Wi-Fi</span>
-        <span class="badge">Lutong Bahay</span>
+      <div class="green-boxes">
+        <span class="green-box">4 cozy rooms</span>
+        <span class="green-box">Free Wi-Fi</span>
+        <span class="green-box">Lutong Bahay</span>
       </div>
       <h1>Comfort Away From Home</h1>
       <p>A warm, welcoming transient house in Impasugong, Bukidnon, made for travellers, hikers, and tourists.</p>
@@ -60,13 +60,15 @@
         <p>Padilla Traveller’s Inn is a transient house in Impasugong, Bukidnon with 4 cozy rooms for travellers, hikers, and tourists. Rest easy with free Wi-Fi, Lutong Bahay meals, and secure parking.</p>
       </div>
 
-      <div class="about-thumbs">
+      <div class="about-photos">
         <div class="thumb t1">
              <img src="assets\DirtyKitchen.jpg" alt="Dirty Kitchen">
         </div>
+
         <div class="thumb t2">
              <img src="assets\RoomEntrance.jpg" alt="Entrance">
         </div>
+
         <div class="thumb t3">
              <img src="assets\overviewEntrance.jpg" alt="Parking Area">
         </div>
@@ -77,6 +79,7 @@
       <div class="feature-photo">
         <img src="assets\closeUp.jpg" alt="Main Building">
       </div>
+
       <div class="feature-card">
         <h3>Rest easy, we’ve got you covered</h3>
         <p>Clean rooms, a warm meal, and a friendly welcome after a long road or a long hike.</p>
@@ -99,58 +102,60 @@
     
     <div class="room-grid">
       <article class="card room-card">
-         <img src="assets\Room1-cover.jpg" alt="Room 1">
+        <img src="assets\Room1_bedroom.jpg" alt="Room 1">
         <div class="room-body">
             <h3>Room 1</h3>
             <div class="price">₱600 <small>/ 20 hrs (1 person)</small></div>
             <ul>
+                <li><i class="fa-solid fa-check"></i>₱1,000 for 2 persons (+₱100 / extra peson)</li>
                 <li><i class="fa-solid fa-check"></i>Free Wi-Fi</li>
                 <li><i class="fa-solid fa-check"></i>Private comfort room</li>
             </ul>
             <label class="btn" for="room1-toggle">View Photos &amp; Details</label>
         </div>
-    </article>
+      </article>
 
       <article class="card room-card">
-        <img src="assets\Room2-cover.jpg" alt="Room 2">
-        <div class="room-body">
+          <img src="assets\Room2_bedroom.jpg" alt="Room 2">
+          <div class="room-body">
             <h3>Room 2</h3>
             <div class="price">₱600 <small>/ 20 hrs (1 person)</small></div>
             <ul>
+                <li><i class="fa-solid fa-check"></i>₱1,000 for 2 persons (+₱100 / extra peson)</li>
                 <li><i class="fa-solid fa-check"></i> Free Wi-Fi</li>
                 <li><i class="fa-solid fa-check"></i> Private comfort room</li>
             </ul>
             <label class="btn" for="room2-toggle">View Photos &amp; Details</label>
-        </div>
-    </article>
+          </div>
+      </article>
 
       <article class="card room-card">
-        <img src="assets\Room3_cover.jpg" alt="Room 3">
-        <div class="room-body">
+        <img src="assets\Room3_bedroom.jpg" alt="Room 3">
+         <div class="room-body">
             <h3>Room 3</h3>
-            <div class="price">₱800 <small>/ 20 hrs (2 people)</small></div>
+            <div class="price">₱600 <small>/ 20 hrs (1 person)</small></div>
             <ul>
-                <li><i class="fa-solid fa-check"></i>+₱100 extra person</li>
+                <li><i class="fa-solid fa-check"></i>₱1,000 for 2 persons (+₱100 / extra person)</li>
                 <li><i class="fa-solid fa-check"></i> Free Wi-Fi</li>
                 <li><i class="fa-solid fa-check"></i> Private comfort room</li>
             </ul>
             <label class="btn" for="room3-toggle">View Photos &amp; Details</label>
-        </div>
-    </article>
+          </div>
+     </article>
 
       <article class="card room-card">
-        <img src="assets\Room4_cover.jpg" alt="Room 4">
+        <img src="assets\Room4_bedroom.jpg" alt="Room 4">
         <div class="room-body">
             <h3>Room 4</h3>
-            <div class="price">₱800<small>/ 20 hrs (2 people)</small></div>
+            <div class="price">₱600 <small>/ 20 hrs (1 person)</small></div>
             <ul>
-                <li><i class="fa-solid fa-check"></i>+₱100 extra person</li>
+                <li><i class="fa-solid fa-check"></i>₱1,000 for 2 persons (+₱100 / extra person)</li>
                 <li><i class="fa-solid fa-check"></i> Free Wi-Fi</li>
                 <li><i class="fa-solid fa-check"></i> Private comfort room</li>
             </ul>
             <label class="btn" for="room4-toggle">View Photos &amp; Details</label>
         </div>
-    </article>
+      </article>
     </div>
 
     <!-- POPUP FOR ROOM 1 -->
@@ -167,11 +172,13 @@
             <input type="radio" name="room1-photo" id="room1-p1" checked>
             <input type="radio" name="room1-photo" id="room1-p2">
             <input type="radio" name="room1-photo" id="room1-p3">
+            
             <div class="shots">
-              <img class="shot" src="assets\Room1_bedroom.jpg" alt="Room 1 Bedroom">
-              <img class="shot alt1" src="assets\Room1_ComfortRoom.jpg" alt="Room 1 Comfort Room">
+              <img class="shot" src="assets\Room1_bedroom1.jpg" alt="Room 1 Bedroom">
+              <img class="shot alt1" src="assets\Room1_comfortRoom.jpg" alt="Room 1 Comfort Room">
               <img class="shot alt2" src="assets\Room1_sink.jpg" alt="Room 1 Sink">
             </div>
+            
             <div class="thumbs">
               <label for="room1-p1">Bedroom</label>
               <label for="room1-p2">Comfort room</label>
@@ -182,11 +189,11 @@
           <div class="modal-details">
             <span class="pill-tag">Room 1</span>
             <h3>Room 1</h3>
-            <div class="price">₱600 <small>/ night · 20 hrs (1 person)</small></div>
+            <div class="price">₱600 <small>/ night · 20 hrs(1 person)</small> <br> ₱1,000 <small>/ night · 20 hrs(2 persons)</small></div>
 
             <h4>Amenities</h4>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i>Air Conditioned</li>
+              <li><i class="fa-solid fa-check"></i>Air-conditioned</li>
               <li><i class="fa-solid fa-check"></i>Free Wi-Fi</li>
               <li><i class="fa-solid fa-check"></i>Private comfort room</li>
               <li><i class="fa-solid fa-check"></i>Lutong Bahay meals on request</li>
@@ -225,9 +232,9 @@
             <input type="radio" name="room2-photo" id="room2-p2">
             <input type="radio" name="room2-photo" id="room2-p3">
             <div class="shots">
-              <img class="shot" src="assets\Room2_Bedroom.jpg" alt="Room 2 Bedroom">
-              <img class="shot" src="assets\Room2,3,4_Comfortroom.jpg" alt="Room 2 Comfort room">
-              <img class="shot" src="assets\Room2_Sink.jpg" alt="Room 2 Sink">
+              <img class="shot" src="assets\Room2_bedroom1.jpg" alt="Room 2 Bedroom">
+              <img class="shot" src="assets\Room2_comfortRoom.jpg" alt="Room 2 Comfort room">
+              <img class="shot" src="assets\Room2_sink.jpg" alt="Room 2 Sink">
             </div>
             <div class="thumbs">
               <label for="room2-p1">Bedroom</label>
@@ -239,11 +246,11 @@
           <div class="modal-details">
             <span class="pill-tag">Room 2</span>
             <h3>Room 2</h3>
-            <div class="price">₱600 <small>/ night · 20 hrs (1 person)</small></div>
+            <div class="price">₱600 <small>/ night · 20 hrs (1 person)</small><br> ₱1,000 <small>/ night · 20 hrs (2 persons)</small></div>
 
             <h4>Amenities</h4>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i>Air Conditioned</li>
+              <li><i class="fa-solid fa-check"></i>Air-conditioned</li>
               <li><i class="fa-solid fa-check"></i>Free Wi-Fi</li>
               <li><i class="fa-solid fa-check"></i>Private comfort room</li>
               <li><i class="fa-solid fa-check"></i>Lutong Bahay meals on request</li>
@@ -282,9 +289,9 @@
             <input type="radio" name="room3-photo" id="room3-p2">
             <input type="radio" name="room3-photo" id="room3-p3">
             <div class="shots">
-              <img class="shot" src="assets\Room3_Bedroom.jpg" alt="Room 3 Bedroom">
-              <img class="shot" src="assets\Room2,3,4_Comfortroom.jpg" alt="Room 3 Comfort room">
-              <img class="shot" src="assets\Room3_Sink.jpg" alt="Room 3 Sink">
+              <img class="shot" src="assets\Room3_bedroom1.jpg" alt="Room 3 Bedroom">
+              <img class="shot" src="assets\Room3_comfortRoom.jpg" alt="Room 3 Comfort room">
+              <img class="shot" src="assets\Room3_sink.jpg" alt="Room 3 Sink">
             </div>
             <div class="thumbs">
               <label for="room3-p1">Bedroom</label>
@@ -296,11 +303,11 @@
           <div class="modal-details">
             <span class="pill-tag">Room 3</span>
             <h3>Room 3</h3>
-            <div class="price">₱800 <small>/ night · Good for 2 people</small></div>
+            <div class="price">₱600 <small>/ night (1 person)</small><br> ₱1,000 <small>/ night (2 persons)</small></div>
 
             <h4>Amenities</h4>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i>Bunk Bed</li>
+              <li><i class="fa-solid fa-check"></i>Air-conditioned</li>
               <li><i class="fa-solid fa-check"></i>Free Wi-Fi</li>
               <li><i class="fa-solid fa-check"></i>Private comfort room</li>
               <li><i class="fa-solid fa-check"></i>Lutong Bahay meals on request</li>
@@ -339,9 +346,9 @@
             <input type="radio" name="room4-photo" id="room4-p2">
             <input type="radio" name="room4-photo" id="room4-p3">
             <div class="shots">
-              <img class="shot" src="assets\Room4_Bedroom.jpg" alt="Room 4 Bedroom">
-              <img class="shot" src="assets\Room2,3,4_Comfortroom.jpg" alt="Room 4 Comfort Room">
-              <img class="shot" src="assets\Room4_Sink - Copy.jpg" alt="Room 4 Sink">
+              <img class="shot" src="assets\Room4_bedroom1.jpg" alt="Room 4 Bedroom">
+              <img class="shot" src="assets\Room4_comfortRoom.jpg" alt="Room 4 Comfort Room">
+              <img class="shot" src="assets\Room4_sink.jpg" alt="Room 4 Sink">
             </div>
             <div class="thumbs">
               <label for="room4-p1">Bedroom</label>
@@ -353,11 +360,11 @@
           <div class="modal-details">
             <span class="pill-tag">Room 4</span>
             <h3>Room 4</h3>
-            <div class="price">₱800 <small>/ night · Good for 2 people</small></div>
+            <div class="price">₱600 <small>/ night (1 person)</small><br> ₱1,000 <small>/ night (2 persons)</small></div>
 
             <h4>Amenities</h4>
             <ul class="check-list">
-              <li><i class="fa-solid fa-check"></i>With Sofa Bed</li>
+              <li><i class="fa-solid fa-check"></i>Air-conditioned</li>
               <li><i class="fa-solid fa-check"></i>Free Wi-Fi</li>
               <li><i class="fa-solid fa-check"></i>Private comfort room</li>
               <li><i class="fa-solid fa-check"></i>Lutong Bahay meals on request</li>
@@ -390,6 +397,7 @@
       <h2>Everything you need for the stay</h2>
       <p>Simple comforts that make a short stay easy.</p>
     </div>
+
     <div class="amenity-grid">
       <div class="card amenity">
         <div class="icon">
@@ -398,6 +406,7 @@
         <h3>Free Wi-Fi</h3>
         <p>Free Wi-Fi for all staying guests.</p>
       </div>
+
       <div class="card amenity">
         <div class="icon">
           <i class="fa-solid fa-bowl-rice"></i>
@@ -405,6 +414,7 @@
         <h3>Lutong Bahay meals</h3>
         <p>Delicious home-cooked meals, available upon request.</p>
       </div>
+
       <div class="card amenity">
         <div class="icon">
           <i class="fa-solid fa-square-parking"></i>
@@ -423,21 +433,22 @@
       <h2>Rates &amp; booking</h2>
       <p>Know the rates, the times, and how to reserve before you arrive.</p>
     </div>
+
     <div class="rates-grid">
       <div class="card panel">
         <h3>Overnight rates</h3>
         <table class="rate-table">
           <tr>
             <td>Room Good for 1 Person</td>
-            <td>₱800</td>
+            <td>₱600</td>
           </tr>
           <tr>
             <td>Room Good for 2 People</td>
-            <td>₱1,200</td>
+            <td>₱1,000</td>
           </tr>
           <tr>
             <td>Additional Guest</td>
-            <td>₱200</td>
+            <td>₱100</td>
           </tr>
           <tr>
             <td>Home-cooked meal</td>
@@ -477,27 +488,27 @@
     </div>
     <div class="faq-grid">
       <details class="faq-item">
-        <summary>How do I reserve a room?</summary>
+        <summary>How do I reserve a room?<i class="fa-solid fa-chevron-down"></i></summary>
         <p>Call or text 09759178563, or use the message tabs below to send a ready-made message or text. We’ll confirm availability for your dates.</p>
       </details>
       <details class="faq-item">
-        <summary>What are the check-in and check-out times?</summary>
-        <p>Check-in is at 2:00 PM and check-out is at 12:00 NN. Ask us if you need to arrive earlier or leave later.</p>
+        <summary>What are the check-in and check-out times?<i class="fa-solid fa-chevron-down"></i></summary>
+        <p>You can check in anytime. Standard overnight stays are valid for 20 hours starting from your arrival time.</p>
       </details>
       <details class="faq-item">
-        <summary>How many rooms do you have?</summary>
+        <summary>How many rooms do you have?<i class="fa-solid fa-chevron-down"></i></summary>
         <p>We have exactly 4 cozy guest rooms for short-term and overnight stays.</p>
       </details>
       <details class="faq-item">
-        <summary>Are meals available?</summary>
+        <summary>Are meals available?<i class="fa-solid fa-chevron-down"></i></summary>
         <p>Yes. Delicious Lutong Bahay (home-cooked) meals are available upon request. Please tell us ahead of time.</p>
       </details>
       <details class="faq-item">
-        <summary>Is the Wi-Fi free?</summary>
+        <summary>Is the Wi-Fi free?<i class="fa-solid fa-chevron-down"></i></summary>
         <p>Yes, free Wi-Fi is available for all staying guests.</p>
       </details>
       <details class="faq-item">
-        <summary>Is there parking for my vehicle?</summary>
+        <summary>Is there parking for my vehicle?<i class="fa-solid fa-chevron-down"></i></summary>
         <p>Yes. We have a large, secure parking area for guest vehicles.</p>
       </details>
     </div>
@@ -559,7 +570,7 @@
         </div>
       </div>
 
-      <!-- RIGHT: quick contact box -->
+      <!-- RIGHT (quick contact box) -->
       <aside class="quick">
         <h3>Quick contact</h3>
         <p>Prefer to talk? Tap a button to call or text us right now.</p>
@@ -568,7 +579,7 @@
       </aside>
     </div>
 
-    <!-- Three clickable info cards -->
+    <!-- Two clickable info cards -->
     <div class="info-row">
       <a class="card info-card" href="tel:09759178563">
         <span class="icon">
@@ -578,19 +589,11 @@
           </span>
         </a>
 
-      <a class="card info-card" href="mailto:daniellecamelapadilla@gmail.com">
+      <a class="card info-card" href="mailto:padillakarlablesy@gmail.com">
         <span class="icon">
           <i class="fa-regular fa-envelope"></i></span><span>
-            <h3>avelitaoadilla@gmail.com</h3>
+            <h3>padillakarlablesy@gmail.com</h3>
             <p>Tap to email</p>
-          </span>
-        </a>
-
-      <a class="card info-card" href="https://www.google.com/maps/search/?api=1&amp;query=Padilla+Travellers+Inn+Impasugong+Bukidnon" target="_blank" rel="noopener">
-        <span class="icon">
-          <i class="fa-solid fa-location-dot"></i></span><span>
-            <h3>Impasugong, Bukidnon</h3>
-            <p>Tap for directions</p>
           </span>
         </a>
     </div>
@@ -661,7 +664,7 @@
     <div class="footer-contact">
       <span><i class="fa-solid fa-location-dot contact-icon"></i> Impasugong, Bukidnon</span>
       <a href="tel:09759178563"><i class="fa-solid fa-phone contact-icon"></i> 09759178563</a>
-      <a href="mailto:daniellecamelapadilla@gmail.com"><i class="fa-regular fa-envelope contact-icon"></i> avelitapadilla@gmail.com</a>
+      <a href="mailto:padillakarlablesy@gmail.com"><i class="fa-regular fa-envelope contact-icon"></i> padillakarlablesy@gmail.com</a>
       <div class="social">
         <a href="https://www.facebook.com/profile.php?id=61552660803230" aria-label="Facebook">
           <i class="fa-brands fa-facebook-f"></i>
