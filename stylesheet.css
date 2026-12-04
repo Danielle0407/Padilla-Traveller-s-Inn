@@ -879,14 +879,13 @@ body:has(.modal-toggle:checked){
     padding:1rem 1.2rem;
     background:var(--azure-light);
     border:1px solid var(--border);
-    border-left:4px solid var(--pine);
     border-radius:var(--radius-sm);
     font-size:.95rem;
     color:var(--text);
 }
 .tab-buttons{
     display:flex;
-    flex-wrap:wrap;
+    flex-wrap:wrap;  
     gap:.8rem;
 }
 /* ---------- Show panel + highlight tab when its radio is checked ---------- */
@@ -899,14 +898,7 @@ body:has(.modal-toggle:checked){
 #tab-question:checked ~ .tab-labels label[for="tab-question"],
 #tab-directions:checked ~ .tab-labels label[for="tab-directions"]{
     background:var(--pine);
-    border-color:var(--pine);
     color:#fff;
-}
-#tab-reserve:focus-visible ~ .tab-labels label[for="tab-reserve"],
-#tab-question:focus-visible ~ .tab-labels label[for="tab-question"],
-#tab-directions:focus-visible ~ .tab-labels label[for="tab-directions"]{
-    outline:3px solid var(--azure);
-    outline-offset:2px;
 }
 
 /* ---------- Quick contact box on the right ---------- */
